@@ -1,0 +1,73 @@
+.homepage {
+  background-color: #F2EAE0;
+}
+
+.cinnamon-rolls{
+  background-color: #FBC3C1;
+}
+
+.stroganoff{
+  background-color: #C7EABB;
+}
+
+.grits{
+  background-color: #B4D3D9;
+}
+
+.homepage-image {
+  max-width: 33%;
+  height: auto;
+  padding: 1px;
+}
+
+.grits-image{
+  max-width: 20%;
+  float: right;
+  margin-top: 20px;
+}
+
+#footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+}
+
+#ingredients{
+  border: 2px solid black;
+  float: left;
+  width: 24%;
+}
+
+#instructions{
+  border: 2px solid black;
+  float: right;
+  width: 74%;
+}
+
+#table {
+  float: right;
+  margin-top: 10px;
+}
+
+table, tr, td {
+  border: 2px solid black;
+  padding: 5px;
+}
+
+h1{
+  font-size: 50px;
+  font-family: "Delius Swash Caps", sans-serif;
+}
+
+h2{
+  font-size: 20px;
+  text-decoration: underline;
+  font-family: sans-serif;
+  padding-left: 10px;
+}
+
+p{
+  font-family: "Montserrat", sans-serif;
+}
