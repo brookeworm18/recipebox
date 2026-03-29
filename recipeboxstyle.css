@@ -51,6 +51,10 @@
   margin-top: 10px;
 }
 
+#no-bullet{
+  list-style-type: none;
+}
+
 table, tr, td {
   border: 2px solid black;
   padding: 5px;
